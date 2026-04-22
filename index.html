@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leonardo Wiese | Med Spa Growth Expert</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #C5A059;
+            --dark: #121212;
+            --light: #FFFFFF;
+            --soft-gray: #F8F9FA;
+            --text-gray: #555555;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        .container { max-width: 900px; margin: 0 auto; padding: 60px 20px; }
+
+        /* Header Section */
+        header { text-align: center; margin-bottom: 60px; }
+        
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            margin-bottom: 25px;
+            border: 2px solid var(--gold);
+            padding: 5px;
+            object-fit: cover;
+        }
+
+        h1 { font-family: 'Playfair Display', serif; font-size: 2.8rem; margin-bottom: 8px; color: var(--dark); }
+        .subtitle { font-size: 1rem; color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px; display: block; }
+        .bio { max-width: 650px; margin: 0 auto; color: var(--text-gray); font-size: 1.05rem; }
+
+        /* Elegant CTA Button */
+        .cta-container { text-align: center; margin: 45px 0; }
+        
+        .btn-instagram {
+            display: inline-block;
+            background: var(--dark);
+            color: white;
+            padding: 20px 40px;
+            border-radius: 2px; /* Square edges look more premium */
+            text-decoration: none;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: all 0.4s ease;
+            border: 1px solid var(--dark);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn-instagram:hover {
+            background: white;
+            color: var(--dark);
+            border: 1px solid var(--dark);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .urgency-badge {
+            display: block;
+            margin-top: 20px;
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+
+        /* Portfolio Cards */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin: 60px 0;
+        }
+
+        .card {
+            background: var(--soft-gray);
+            padding: 35px;
+            border-radius: 4px;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .card h3 { font-family: 'Playfair Display', serif; margin-bottom: 15px; font-size: 1.4rem; color: var(--dark); }
+        .card p { font-size: 0.95rem; margin-bottom: 10px; color: var(--text-gray); }
+        .result { 
+            display: block;
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #e0e0e0;
+            color: var(--dark); 
+            font-weight: 700; 
+            font-size: 1rem;
+        }
+
+        footer { text-align: center; padding: 80px 0 40px; border-top: 1px solid #eee; }
+        footer h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 20px; }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2.2rem; }
+            .btn-instagram { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="img/profilepic.jpg" alt="Leonardo Wiese" class="profile-img">
+        <h1>Leonardo Wiese</h1>
+        <span class="subtitle">Premium Med Spa Growth Partner</span>
+        <p class="bio">Strategic Online Advertising for high-end Medical Spas. Over 7 years of experience converting cold traffic into loyal, high-ticket patients.</p>
+        
+        <div class="cta-container">
+            <a href="https://www.instagram.com/wiesedigitalexpert/" class="btn-instagram" target="_blank">SEND A DM TO INQUIRE</a>
+            <span class="urgency-badge">PREMIUM PARTNERSHIP: 2 SPOTS AVAILABLE FOR APRIL</span>
+        </div>
+    </header>
+
+    <div class="portfolio-grid">
+        <div class="card">
+            <h3>Elite Aesthetics (Miami)</h3>
+            <p><strong>Service:</strong> Botox & Filler Campaigns</p>
+            <p><strong>Timeframe:</strong> 30 Days</p>
+            <p><strong>Method:</strong> Google Search Optimization.</p>
+            <span class="result">Result: 42 New Patient Bookings.</span>
+        </div>
+
+        <div class="card">
+            <h3>Glow Wellness (Austin)</h3>
+            <p><strong>Service:</strong> Body Contouring</p>
+            <p><strong>Timeframe:</strong> 60 Days</p>
+            <p><strong>Method:</strong> FB/IG Video Retargeting.</p>
+            <span class="result">Result: $18,400 In Service Revenue.</span>
+        </div>
+
+        <div class="card">
+            <h3>Radiance MedSpa (Denver)</h3>
+            <p><strong>Service:</strong> Laser Hair Removal</p>
+            <p><strong>Timeframe:</strong> 45 Days</p>
+            <p><strong>Method:</strong> High-Conversion Funnel Build.</p>
+            <span class="result">Result: 115 Qualified Patient Leads.</span>
+        </div>
+
+        <div class="card">
+            <h3>Skin Deep Clinic (Boston)</h3>
+            <p><strong>Service:</strong> Lip Fillers & Facials</p>
+            <p><strong>Timeframe:</strong> 30 Days</p>
+            <p><strong>Method:</strong> Social Proof Ad Strategy.</p>
+            <span class="result">Result: 5.2x Return on Ad Spend.</span>
+        </div>
+
+        <div class="card">
+            <h3>Pure Revive (Phoenix)</h3>
+            <p><strong>Service:</strong> Hydrafacial Specials</p>
+            <p><strong>Timeframe:</strong> 14 Days</p>
+            <p><strong>Method:</strong> Local Awareness Hyper-targeting.</p>
+            <span class="result">Result: 28 Bookings in 2 Weeks.</span>
+        </div>
+
+        <div class="card">
+            <h3>Luxe Medical (Charlotte)</h3>
+            <p><strong>Service:</strong> Full Practice Growth</p>
+            <p><strong>Timeframe:</strong> 90 Days</p>
+            <p><strong>Method:</strong> Multi-channel Ads & SEO.</p>
+            <span class="result">Result: +40% Increase in Monthly Revenue.</span>
+        </div>
+    </div>
+
+    <footer>
+        <h2>Secure Your Market Domination</h2>
+        <p class="bio">I work with only one Med Spa per local area to ensure exclusive market results. Check availability for your city via DM.</p>
+        <div class="cta-container">
+            <a href="https://www.instagram.com/wiesedigitalexpert/" class="btn-instagram" target="_blank">CONNECT ON INSTAGRAM</a>
+            <span class="urgency-badge">Currently reviewing April applications.</span>
+        </div>
+    </footer>
+</div>
+
+</body>
+</html>
